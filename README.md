@@ -18,6 +18,7 @@ Lecture slides, labs, and projects for the Machine Learning course at Westlake U
 - [Lecture review notes](reviews/)
 - [Project 1: description](projects/project1/project1_description.pdf), [starter files and data](projects/project1/), [public tests](projects/project1/grading_tests/README.md)
 - [Project 2 — Auto-Research Challenge: description](projects/project2/project2_description.pdf), [code and setup guide](projects/project2/code/README.md)
+- [Combined lecture notes (Lectures 02–08 and 10–12)](reviews/lecture-notes.pdf)
 - [Sample exam](sample_exam/exam.pdf)
 - [Lab report template](labs/report_template/)
 - [Python setup guide](labs/lab02/python_setup_tutorial.md) and [NumPy primer](labs/lab02/npprimer.ipynb)
